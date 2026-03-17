@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #d4af35;
+  --color-charcoal: #333333;
+  --color-background-light: #f8f7f6;
+  --color-background-dark: #201d12;
+  --font-display: "Inter", sans-serif;
+  
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-display);
+    color: var(--color-charcoal);
+  }
+}
+
+@layer utilities {
+  .glass-nav {
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.8);
+  }
+  .gold-gradient-border {
+    position: relative;
+    background: white;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+  }
+  .gold-gradient-border::after {
+    content: '';
+    position: absolute;
+    top: -2px; bottom: -2px; left: -2px; right: -2px;
+    background: linear-gradient(45deg, #d4af35, #f4e1a1, #d4af35);
+    z-index: -1;
+    border-radius: 1.5rem;
+  }
+}

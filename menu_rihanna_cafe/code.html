@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d4af35",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#201d12",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Rihanna Cafe - Visual Menu</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Sticky Header -->
+<header class="sticky top-0 z-50 w-full border-b border-primary/20 bg-background-light/80 backdrop-blur-md dark:bg-background-dark/80 px-4 md:px-10 py-3">
+<div class="max-w-[1200px] mx-auto flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">auto_awesome</span>
+</div>
+<div class="flex flex-col">
+<h2 class="text-lg font-bold leading-tight tracking-tight">Rihanna Cafe</h2>
+<span class="text-[10px] uppercase tracking-widest text-primary font-bold">Premium Lounge</span>
+</div>
+</div>
+<div class="hidden md:flex flex-1 justify-center gap-8">
+<nav class="flex gap-6 items-center">
+<a class="text-sm font-semibold text-primary border-b-2 border-primary pb-1" href="#">Menu</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Booking Lapangan</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Membership</a>
+</nav>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/10 text-primary hover:bg-primary/20 transition-all">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/10 text-primary hover:bg-primary/20 transition-all">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+<div class="h-10 w-10 rounded-full bg-primary/30 border-2 border-primary/50 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="User profile avatar photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDULelfLkPh25-kXzBBP5qT7C_5QaFfyqool_fMEJPdVbClkj8_FsDE2UsfpwgSklMXFIdtXJvdewFUFCgMlBLet4Sewzqf5GwdwGdCWkSQ5NvY3-6LtCKT-5DBwnyGv6nHlklyGE5T9OFKfwhhIaspn2cyb-dtxQ0dEmOy__AVAGrTDdRPe2n8dP_Oy-Px1IzuhpdCu8jQ2yTid_NxD7Z0MB0uGPv-7zntORH8W0OqjrFdvqFVGtoiYpa-Slaux2_R3m_M_BJSII"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 max-w-[1200px] mx-auto w-full px-4 py-8">
+<!-- Hero Section -->
+<section class="mb-10 text-center md:text-left">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="max-w-2xl">
+<h1 class="text-4xl md:text-5xl font-black leading-tight tracking-tight mb-4">
+                            Nikmati Hidangan <span class="text-primary underline decoration-primary/30">Setelah Main</span>
+</h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg">
+                            Pilihan menu lezat yang dikurasi khusus untuk memulihkan energi Anda setelah beraktivitas di lapangan.
+                        </p>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 md:flex-none px-6 py-3 bg-primary text-white font-bold rounded-xl shadow-lg shadow-primary/20 hover:scale-105 transition-transform">
+                            Pesan Sekarang
+                        </button>
+<button class="flex-1 md:flex-none px-6 py-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-bold rounded-xl hover:bg-slate-50 transition-colors">
+                            Takeaway
+                        </button>
+</div>
+</div>
+</section>
+<!-- Special Banner -->
+<div class="mb-12 @container">
+<div class="flex flex-col md:flex-row items-center justify-between gap-6 rounded-2xl bg-gradient-to-r from-primary/20 to-primary/5 border border-primary/30 p-6 md:p-8">
+<div class="flex items-center gap-5">
+<div class="hidden sm:flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white shadow-inner">
+<span class="material-symbols-outlined text-3xl">confirmation_number</span>
+</div>
+<div class="flex flex-col">
+<h3 class="text-xl font-bold">Pesan lapangan hari ini?</h3>
+<p class="text-slate-700 dark:text-slate-300">Tunjukkan kode booking Anda dan dapatkan <span class="font-bold text-primary">diskon 15%</span> untuk semua menu kafe!</p>
+</div>
+</div>
+<button class="w-full md:w-auto px-6 py-3 bg-primary text-white font-bold rounded-xl hover:brightness-110 transition-all">
+                        Lihat Kode Booking
+                    </button>
+</div>
+</div>
+<!-- Categories Tabs -->
+<div class="sticky top-[73px] z-40 bg-background-light dark:bg-background-dark py-4 mb-8">
+<div class="flex overflow-x-auto no-scrollbar gap-2 md:gap-4 pb-2">
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-primary text-white font-bold text-sm shadow-md">
+                        Makanan Utama
+                    </button>
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 font-semibold text-sm hover:border-primary/50">
+                        Cemilan
+                    </button>
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 font-semibold text-sm hover:border-primary/50">
+                        Minuman Segar
+                    </button>
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 font-semibold text-sm hover:border-primary/50">
+                        Dessert
+                    </button>
+</div>
+</div>
+<!-- Menu Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Item 1 -->
+<div class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 hover:shadow-xl transition-all duration-300">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Healthy salmon and avocado bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_I4NWhQ2I7SFIz7ki3TgR4Q6SGwewlUboadC7oLN0Bag4gxi1H1U3hdAXHmVF4nid-7054zgaDt9Xq3HYILWU8y8s5q8X3CJ7AzyTSqu9YKWsVB8dZw6fi7M-5e1IlSB55FtNNnwFxEiaKLYDaZzap-c5TRzYxEOTYH1psOtPXpWvXTGP57s8k5mP4zEe3dgDXQ3mDnmu6z1ko9rcmzwEStYzvBASITpNLnWiLP9Jo-NVg9PMkaMLDf4_P3nLonnsF5kuAtUsims"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-black uppercase text-primary tracking-widest border border-primary/20">Best Seller</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-1">Rihanna Signature Bowl</h3>
+<p class="text-sm text-slate-500 mb-4 line-clamp-2">Nasi merah organik dengan salmon panggang, alpukat segar, dan saus wijen spesial.</p>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-700 pt-4">
+<div>
+<p class="text-xs text-slate-400 line-through">Rp 75.000</p>
+<p class="text-lg font-black text-primary">Rp 55.000 <span class="text-[10px] font-medium text-slate-500">Member</span></p>
+</div>
+<button class="h-10 w-10 rounded-full bg-primary text-white flex items-center justify-center hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 hover:shadow-xl transition-all duration-300">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Fresh Mediterranean salad platter" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBB4_jquPxtu-TymCH-dgOSUHv5mO9bK7IhhgMbETb30phdmH_nEjZtG1l_3mxkEiIEBBSwtxNp-T0A24MuLPcxymEa4_LmCBSQ34FXYCnG4BLhf1x9JMCsbLo_-07J6FL-zIk4S2OeCQ2eRJLeguptnrlKZ0N8LTHR5UUcPzn-wiytuQT19OyVsiE_tKF4C_O0vBZ7hqveM_JmZTvA9NJtZeGUwSfnING4HRKCuGsQZbpMzsJmHOUFoRRPFNz5TF0j5WfXKPPr7OA"/>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-1">Power Garden Salad</h3>
+<p class="text-sm text-slate-500 mb-4 line-clamp-2">Mix sayuran hijau, kacang-kacangan, dan feta cheese dengan dressing lemon olive oil.</p>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-700 pt-4">
+<div>
+<p class="text-xs text-slate-400 line-through">Rp 45.000</p>
+<p class="text-lg font-black text-primary">Rp 32.000 <span class="text-[10px] font-medium text-slate-500">Member</span></p>
+</div>
+<button class="h-10 w-10 rounded-full bg-primary text-white flex items-center justify-center hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 hover:shadow-xl transition-all duration-300">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Grilled BBQ chicken breast" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvHGchCnbi3VBQjBNKbiGmN-9jskkHIL-bHJeo2_F6FP9bazrOW-KYVdM1JRfuDi3VWiHFOumAbcsbGucd0KufnFhRSsadzF9mLzPeQx4VghhCAFfqTb_ZWMdSgRIV8uyZWl1IGnAIPQgz1-VfJaGkPg0j3Iib4AOeiTUAcrXxZwUSLDIdtHffyv9hEM_4FZsyiD5ndkRpyE6vyofWQ-xAUoJ45KYnGzpzk_gSrRODMuY57s8yccVt-JYRjyV0rn-4yyOM0kzcAmA"/>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-1">Grilled Chicken BBQ</h3>
+<p class="text-sm text-slate-500 mb-4 line-clamp-2">Dada ayam panggang empuk dengan saus BBQ home-made dan kentang tumbuk.</p>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-700 pt-4">
+<div>
+<p class="text-xs text-slate-400 line-through">Rp 65.000</p>
+<p class="text-lg font-black text-primary">Rp 48.000 <span class="text-[10px] font-medium text-slate-500">Member</span></p>
+</div>
+<button class="h-10 w-10 rounded-full bg-primary text-white flex items-center justify-center hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 hover:shadow-xl transition-all duration-300">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Premium Wagyu Beef Burger" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSR4DP5t1OoFjJh8dI_zgZgrVXt1fF1ixt2UqnzT0SBQdj1qLIH8gndb5c6c4gn6t5Np_xZnSLZqG5OkAi9QIHY4Sw2rmUVFPl8nLcp9Fx8_tsdi3OZlPuy_pWnikkZr4R0NGp9T_RZSNCFLrre5hpiXCdCwqRoOxFLc530QiSnV7MKGOPa-xkLOHaFk_6Qu34MLzvPgkKclHDM2dkYEHzG5T_RalYiuhU76RUm-bgQpIRJwGNn3jPYviloCJVM9Lmbtz-7EiP6io"/>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-1">Wagyu Athlete Burger</h3>
+<p class="text-sm text-slate-500 mb-4 line-clamp-2">Daging wagyu premium, rendah lemak, dengan bun gandum dan selada segar.</p>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-700 pt-4">
+<div>
+<p class="text-xs text-slate-400 line-through">Rp 95.000</p>
+<p class="text-lg font-black text-primary">Rp 75.000 <span class="text-[10px] font-medium text-slate-500">Member</span></p>
+</div>
+<button class="h-10 w-10 rounded-full bg-primary text-white flex items-center justify-center hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 hover:shadow-xl transition-all duration-300">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Classic cheese burger with fries" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3GuUqQBhcsziEJPlNtTO1LprG7_k-h7FSuEsMG79yuW8xvUmkLlrn8iRUrmO4alcd2pUhg9mMr9B2sejEB2_Bki464N3rNcBl3JVNm95zTMWxe98JlnSK6dmBt7FkN6Joux-4VLsgTs8sRsFhP-4elXvln2GhcTF5nZDACqrnynAIhRV-5tASP11rTqehYuPj7MNHaWcC49aFMM_44KOOYWOPF4JuONS1fFspwmw5xci2ujJ4GfIEJmpDu_pU83pqYD4c9U7eKjA"/>
+<div class="absolute top-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest">Favorit</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-1">Cheese Lava Fries</h3>
+<p class="text-sm text-slate-500 mb-4 line-clamp-2">Kentang goreng renyah dengan siraman saus keju meleleh dan taburan parsley.</p>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-700 pt-4">
+<div>
+<p class="text-xs text-slate-400 line-through">Rp 35.000</p>
+<p class="text-lg font-black text-primary">Rp 25.000 <span class="text-[10px] font-medium text-slate-500">Member</span></p>
+</div>
+<button class="h-10 w-10 rounded-full bg-primary text-white flex items-center justify-center hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 6 -->
+<div class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 hover:shadow-xl transition-all duration-300">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Refreshing cold orange juice" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAWotdxhLEAc04dLCSIXpUk6LrubJoLY-_sWPNZCS9QxCivxUYt8C15b03kN4KsDF4DFrJ0UQd-s8F-7dcnVahQiUwzJ3Dk18TBnjUVHGr03qh9YyF9mnkLzGqbJItslJKOx8ROesyru8Xm1bT2wRV2Dlg6bSCrS6neAITN37wGUFxFVyEQF8wwyBn4jbDJkyVq0mBCvokVXjKEFQGny6Q4fqIC39oo7lKNiV5Mp_cGdhXF7gXiHsbwlcUzpGPUIrAq357EHhu4mQ"/>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-1">Cold Press Detox</h3>
+<p class="text-sm text-slate-500 mb-4 line-clamp-2">Jus murni dari jeruk, apel, dan wortel tanpa tambahan gula. Sangat menyegarkan!</p>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-700 pt-4">
+<div>
+<p class="text-xs text-slate-400 line-through">Rp 38.000</p>
+<p class="text-lg font-black text-primary">Rp 28.000 <span class="text-[10px] font-medium text-slate-500">Member</span></p>
+</div>
+<button class="h-10 w-10 rounded-full bg-primary text-white flex items-center justify-center hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="mt-20 border-t border-primary/10 bg-white dark:bg-background-dark py-12 px-4 md:px-10">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+<div class="md:col-span-2">
+<div class="flex items-center gap-4 mb-6">
+<div class="text-primary">
+<span class="material-symbols-outlined text-4xl">auto_awesome</span>
+</div>
+<h2 class="text-2xl font-black">Rihanna Cafe</h2>
+</div>
+<p class="text-slate-500 dark:text-slate-400 max-w-sm mb-6">
+                        Tempat terbaik untuk bersantai dan memulihkan energi setelah berolahraga. Kami menyajikan hidangan berkualitas tinggi untuk para atlet dan pecinta gaya hidup sehat.
+                    </p>
+<div class="flex gap-4">
+<a class="h-10 w-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="h-10 w-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-primary">Layanan</h4>
+<ul class="flex flex-col gap-3 text-slate-500 dark:text-slate-400 text-sm">
+<li><a class="hover:text-primary" href="#">Menu Utama</a></li>
+<li><a class="hover:text-primary" href="#">Booking Lapangan</a></li>
+<li><a class="hover:text-primary" href="#">Event &amp; Catering</a></li>
+<li><a class="hover:text-primary" href="#">Membership HR</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-primary">Kontak Kami</h4>
+<ul class="flex flex-col gap-3 text-slate-500 dark:text-slate-400 text-sm">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                            Kawasan Olahraga Rihanna, Jakarta
+                        </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">call</span>
+                            +62 812 3456 7890
+                        </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                            07:00 - 22:00 WIB
+                        </li>
+</ul>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto border-t border-slate-100 dark:border-slate-800 mt-12 pt-8 text-center text-xs text-slate-400">
+                © 2024 Rihanna Cafe by HR Rihanna. All rights reserved.
+            </div>
+</footer>
+<!-- Bottom Sticky Mobile CTA -->
+<div class="md:hidden fixed bottom-0 left-0 w-full p-4 bg-white/90 backdrop-blur-md border-t border-slate-100 z-50">
+<div class="flex items-center justify-between gap-4">
+<div class="flex flex-col">
+<span class="text-[10px] text-slate-500 font-bold uppercase">Total Pesanan</span>
+<span class="text-lg font-black text-primary">Rp 0</span>
+</div>
+<button class="flex-1 py-3 bg-primary text-white font-bold rounded-xl shadow-lg">
+                    Check Out (0)
+                </button>
+</div>
+</div>
+</div>
+</body></html>
